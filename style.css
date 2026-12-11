@@ -1,0 +1,117 @@
+/* Reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #313338; /* Fond sombre standard Discord */
+    font-family: 'gg sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #B5BAC1; /* Texte gris clair */
+}
+
+.container {
+    background-color: #1E1F22; /* Fond de la carte */
+    padding: 32px;
+    width: 480px;
+    border-radius: 5px;
+    text-align: center;
+    box-shadow: 0 2px 10px 0 rgba(0,0,0,0.2);
+}
+
+.logo {
+    width: 166px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #F2F3F4;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+label {
+    text-align: left;
+    font-weight: 500;
+    color: #B5BAC1;
+    font-size: 14px;
+}
+
+input[type="text"], input[type="password"] {
+    background-color: #1E1F22; /* Fond des inputs */
+    border: none;
+    border-radius: 3px;
+    padding: 10px;
+    color: #DBDEE1;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    box-shadow: 0 0 0 2px #5865F2; /* Bordure violette au focus */
+}
+
+button {
+    background-color: #5865F2; /* Le fameux violet Discord */
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #4752C4; /* Violet plus foncé au survol */
+}
+
+.forgot-password {
+    color: #B5BAC1;
+    text-decoration: none;
+    font-size: 14px;
+    text-align: left;
+    margin-top: -8px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.footer-links {
+    margin-top: 24px;
+    font-size: 14px;
+}
+
+.footer-links a {
+    color: #00A4FC; /* Bleu des liens */
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Pour mobile */
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+    }
+}
