@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discord</title>
+    <!-- On lie le CSS que tu as créé -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Police officielle Google Fonts pour le fallback -->
+    <link href="https://fonts.googleapis.com/css2?family=gg+sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <img src="https://discord.com/assets/9846b3065f83c4d6c7a3.png" alt="Discord Logo" class="logo">
+        
+        <h2>Welcome back!</h2>
+        <p>We're so excited to see you again!</p>
+
+        <form action="log" method="POST">
+            <label for="login">Email or phone number</label>
+            <input type="text" id="login" name="login" required autocomplete="off">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Log In</button>
+            
+            <a href="#" class="forgot-password">Forgot your password?</a>
+        </form>
+
+        <div class="footer-links">
+            <p>Need an account? <a href="#">Register</a></p>
+            <p><a href="#">Discord</a> | <a href="#">About</a> | <a href="#">Blog</a> | <a href="#">Jobs</a></p>
+        </div>
+    </div>
+</body>
+</html>
